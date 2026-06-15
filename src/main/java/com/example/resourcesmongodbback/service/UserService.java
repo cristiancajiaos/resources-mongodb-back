@@ -21,11 +21,11 @@ public class UserService {
     return userRepository.save(user);
   }
 
-  public Optional<User> getUserById(Long id) {
+  public Optional<User> getUserById(String id) {
     return userRepository.findById(id);
   }
 
-  public void deleteUserById(Long id) {
+  public void deleteUserById(String id) {
     userRepository.deleteById(id);
   }
 }
